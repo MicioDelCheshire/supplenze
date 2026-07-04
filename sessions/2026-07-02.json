@@ -1,0 +1,140 @@
+{
+    "date": "2026-07-02",
+    "assignments": [
+        {
+            "sede": "Sede",
+            "ora": 1,
+            "classe": "5G",
+            "assente": "Gini",
+            "motivo": "Permesso",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "succursale",
+            "ora": 1,
+            "classe": "2E",
+            "assente": "Montresor",
+            "motivo": "Gita",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 1,
+            "classe": "2I",
+            "assente": "Cancian",
+            "motivo": "Assenza",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 1,
+            "classe": "3I",
+            "assente": "Miglietta",
+            "motivo": "Permesso",
+            "supplente": "La Mela Veca",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 2,
+            "classe": "4E",
+            "assente": "Danzi",
+            "motivo": "Gita",
+            "supplente": "La Mela Veca",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 3,
+            "classe": "4E",
+            "assente": "Danzi",
+            "motivo": "Gita",
+            "supplente": "Montini",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 3,
+            "classe": "4H",
+            "assente": "Bellesini",
+            "motivo": "Assenza",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 4,
+            "classe": "5G",
+            "assente": "Vaccari",
+            "motivo": "Assenza",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 4,
+            "classe": "2I",
+            "assente": "Bellesini",
+            "motivo": "Assenza",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 5,
+            "classe": "1I",
+            "assente": "Bellesini",
+            "motivo": "Assenza",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 5,
+            "classe": "4AL",
+            "assente": "Cancian",
+            "motivo": "Assenza",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 5,
+            "classe": "3A",
+            "assente": "Tinelli",
+            "motivo": "Gita",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 5,
+            "classe": "2H",
+            "assente": "Vaccari",
+            "motivo": "Assenza",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 6,
+            "classe": "4E",
+            "assente": "Tinelli",
+            "motivo": "Gita",
+            "supplente": "",
+            "note": ""
+        },
+        {
+            "sede": "Sede",
+            "ora": 6,
+            "classe": "5H",
+            "assente": "Bellesini",
+            "motivo": "Assenza",
+            "supplente": "",
+            "note": ""
+        }
+    ]
+}
